@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>formulabook</title>
+<link rel="stylesheet" href="./demo/style.css">
+<link rel="icon" href="./logo.svg">
+</head>
+<body>
+<header>
+  <img src="./logo.svg" alt="formulabook" width="36" height="36">
+  <div class="titles">
+    <h1>formulabook</h1>
+    <p>a spreadsheet calculation engine in the browser. type in a cell, start with = for a formula.</p>
+  </div>
+  <div class="actions">
+    <button id="sample" type="button">sample</button>
+    <button id="export" type="button">csv out</button>
+    <button id="import" type="button">csv in</button>
+    <button id="clear" type="button">clear</button>
+  </div>
+</header>
+<div class="bar">
+  <span class="addr" id="addr">A1</span>
+  <input id="formula" type="text" spellcheck="false" autocomplete="off" placeholder="value or =formula">
+  <button id="commit" type="button">enter</button>
+</div>
+<main>
+  <div class="grid-wrap" id="wrap">
+    <table id="grid"><thead></thead><tbody></tbody></table>
+  </div>
+</main>
+<footer>
+  <span id="status">ready</span>
+  <span id="hint">arrows move, enter commits, delete clears, tab commits and moves right</span>
+</footer>
+<input type="file" id="file" accept=".csv,text/csv" hidden>
+<script type="module" src="./demo/app.js"></script>
+</body>
+</html>
