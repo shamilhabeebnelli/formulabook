@@ -1,0 +1,19 @@
+{
+  "name": "formulabook",
+  "version": "1.0.0",
+  "description": "spreadsheet formula engine with a dependency graph and incremental recalculation",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./csv": "./src/csv.js",
+    "./workbook": "./src/workbook.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["spreadsheet", "formula", "excel", "recalculation", "dependency-graph"],
+  "author": "Shamil Habeeb Nelli",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=18" }
+}
